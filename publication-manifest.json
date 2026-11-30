@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "artifactHash": "14564d564f436b3dc0d88feabc0cf3390539de42d1ed87404436daaa0888929b",
+  "artifactHash": "d906abee521cd15b4ee9b0061779abbf093796077ef4ee1002022118ed9a5b97",
   "snapshotHash": "7f9576eb5ad58909279700cd56c58ba0046336b2c290b04fd8cd7d64ce0268cf",
   "files": [
     {
@@ -11,7 +11,7 @@
     {
       "file": "aa-charts.json",
       "bytes": 649,
-      "sha256": "0b571f69d14a5d88416a19aa3eb79aef69bb6b10ab6607f0882dabcf4ec8337f"
+      "sha256": "e9af0a0204cb4cd6492e899bac383b764c1d0a72db0fa6d15efdf9de3869045e"
     },
     {
       "file": "aa-cost.png",
