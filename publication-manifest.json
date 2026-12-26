@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "artifactHash": "1c2ba7ab729332c8cc06bb14785917ea92656e336ececf6e775a883fe64e3054",
+  "artifactHash": "afddae348f1731fcbd4414cd26883fc8f2bdbf5d75cfa30528aa40f13e1e0752",
   "snapshotHash": "7f9576eb5ad58909279700cd56c58ba0046336b2c290b04fd8cd7d64ce0268cf",
   "files": [
     {
@@ -11,22 +11,22 @@
     {
       "file": "aa-charts.json",
       "bytes": 649,
-      "sha256": "793cdffee75a8c74fab6f5a4af1036f69381c96d825b7da97ef7b471efefdc9f"
+      "sha256": "2cbf57d01f6afac0bb02c44ccae8e82bcb269badf15f89068135f404b4f11cdf"
     },
     {
       "file": "aa-cost.png",
-      "bytes": 66181,
-      "sha256": "a266843767a00f1c4ccd55abc0c3c470dbb2ae0597e7575769e02ba1bb00ec11"
+      "bytes": 66189,
+      "sha256": "33cb8c6a2020221a32f4116a0f624c6630b157ad84a6637d328cb6d59689e8a6"
     },
     {
       "file": "aa-intelligence.png",
-      "bytes": 62953,
-      "sha256": "7a7ce24cc3b7937d684506a078b9e62b2a318da0316827c34f0df78171ebed58"
+      "bytes": 62961,
+      "sha256": "363830420daffb370ef019f9ca524609580f9e9c45ff605882ef14ecb3ce6630"
     },
     {
       "file": "aa-speed.png",
-      "bytes": 66101,
-      "sha256": "6a387febab142d261aff5dcecc5eba6c9795e73c99b0cedadf20f03f38e508b4"
+      "bytes": 65895,
+      "sha256": "a29049ccd0b906733c258e7a6286b187e00f2bffc7ea71bddde6c406106c89b9"
     },
     {
       "file": "app.js",
